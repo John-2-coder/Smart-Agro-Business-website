@@ -1,0 +1,42 @@
+/* Reset */
+* { margin:0; padding:0; box-sizing:border-box; font-family: Arial,sans-serif; }
+
+/* Container */
+.container { width: 90%; max-width: 1200px; margin: auto; }
+
+/* Header */
+header { background:#2E8B57; color:white; padding:15px 0; }
+header h1 { display:inline-block; margin-left:10px; }
+header nav { float:right; }
+header nav ul { list-style:none; }
+header nav ul li { display:inline-block; margin-left:20px; }
+header nav ul li a { color:white; text-decoration:none; font-weight:bold; }
+
+/* Hero */
+.hero { background:url('https://images.unsplash.com/photo-1506084868230-bb9d95c24759?auto=format&fit=crop&w=1350&q=80') no-repeat center/cover; color:white; text-align:center; padding:150px 0; }
+.hero .btn { display:inline-block; margin-top:20px; background:#FFA500; color:white; padding:10px 20px; text-decoration:none; border-radius:5px; }
+
+/* Sections */
+.section { padding:80px 0; text-align:center; }
+.section-alt { background:#f4f4f4; }
+.dashboard { display:flex; justify-content:center; gap:20px; flex-wrap:wrap; margin-top:40px; }
+.dashboard-card { background:white; padding:20px; border-radius:10px; width:300px; box-shadow:0 5px 15px rgba(0,0,0,0.1); text-align:left; }
+.dashboard-card input, .dashboard-card button { margin-top:10px; width:100%; padding:10px; border-radius:5px; border:1px solid #ccc; }
+.dashboard-card button { background:#2E8B57; color:white; border:none; cursor:pointer; }
+.dashboard-card button:hover { background:#276747; }
+.dashboard-card ul { margin-top:10px; list-style: disc; padding-left:20px; }
+
+/* Contact Form */
+form { max-width:500px; margin:auto; display:flex; flex-direction:column; gap:15px; }
+form input, form textarea { padding:10px; border-radius:5px; border:1px solid #ccc; }
+form button { background:#2E8B57; color:white; padding:10px; border:none; border-radius:5px; cursor:pointer; }
+form button:hover { background:#276747; }
+
+/* Footer */
+footer { 
+    background:#2E8B57; color:white; 
+    text-align:center; padding:20px 0;
+     margin-top:100px;
+    bottom: 0;
+    width: 100%;
+ }

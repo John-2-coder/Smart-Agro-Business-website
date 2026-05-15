@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farmers Dashboard - AgriConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="container">
+        <h1>AgriConnect</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="farmers.html">Farmers</a></li>
+                <li><a href="suppliers.html">Suppliers</a></li>
+                <li><a href="investors.html">Investors</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<section class="section">
+    <div class="container">
+        <h2>Farmers Dashboard</h2>
+        <p>Track farm activities, manage production, and sell products.</p>
+        <div class="dashboard">
+            <div class="dashboard-card">
+                <h3>Add Activity</h3>
+                <input type="text" id="activityInput" placeholder="e.g., Plant Tomatoes">
+                <button onclick="addActivity()">Add</button>
+                <ul id="activityList"></ul>
+            </div>
+            <div class="dashboard-card">
+                <h3>Track Production</h3>
+                <input type="text" id="cropInput" placeholder="Crop Name">
+                <input type="number" id="yieldInput" placeholder="Yield (kg)">
+                <button onclick="addProduction()">Add</button>
+                <ul id="productionList"></ul>
+            </div>
+            <div class="dashboard-card">
+                <h3>Sell Products</h3>
+                <input type="text" id="productInput" placeholder="Product Name">
+                <input type="number" id="priceInput" placeholder="Price per unit">
+                <button onclick="addProduct()">List Product</button>
+                <ul id="productList"></ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>&copy; 2026 AgriConnect. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

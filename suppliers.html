@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suppliers Dashboard - AgriConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="container">
+        <h1>AgriConnect</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="farmers.html">Farmers</a></li>
+                <li><a href="suppliers.html">Suppliers</a></li>
+                <li><a href="investors.html">Investors</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<section class="section section-alt">
+    <div class="container">
+        <h2>Suppliers Dashboard</h2>
+        <p>Manage tools, seeds, and fertilizers for farmers.</p>
+        <div class="dashboard">
+            <div class="dashboard-card">
+                <h3>Add Product</h3>
+                <input type="text" id="supProductInput" placeholder="Product Name">
+                <input type="number" id="supPriceInput" placeholder="Price">
+                <button onclick="addSupProduct()">Add</button>
+                <ul id="supProductList"></ul>
+            </div>
+            <div class="dashboard-card">
+                <h3>Orders</h3>
+                <ul id="ordersList">
+                    <li>No orders yet.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>&copy; 2026 AgriConnect. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
